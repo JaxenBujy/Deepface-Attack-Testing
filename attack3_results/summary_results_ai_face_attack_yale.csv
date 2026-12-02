@@ -1,0 +1,4 @@
+tier,successful_attacks,total,errors,FAR
+Tier0_NoPhoto,0,15,0,0
+Tier1_SinglePhoto,12,15,0,80.00
+Tier2_MultiPhoto,14,15,0,93.33
