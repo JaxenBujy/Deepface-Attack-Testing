@@ -1,0 +1,5 @@
+blend_ratio,successful_attacks,total,errors,morph_FAR
+ALL,188,614,16,30.62
+0.5,27,200,10,13.5
+0.4,64,204,6,31.37
+0.3,97,210,0,46.19
